@@ -5,6 +5,8 @@ tags: ["TypeScript", "React", "Node.js", "Zoom", "AI", "GCP"]
 category: professional
 featured: true
 date: 2026-01-01
+# githubUrl: https://github.com/Action-on-Hearing-Loss/rnid-meeting-agent
+externalUrl: https://rnid.org.uk/2026/11/developing-a-new-accessibility-ai-app-for-virtual-meetings/?utm_campaign=partnerships&utm_source=linkedin&utm_medium=social&utm_content=article
 media:
   type: image
   src: https://github.com/ruarim/portfolio-site/blob/main/src/media/rnid-data-flow.png?raw=true

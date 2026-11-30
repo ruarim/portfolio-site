@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import ExternalLink from './ExternalLink.astro';
 import GitHubLink from './GitHubLink.astro';
 import { withBase } from '../lib/paths';
 
@@ -22,9 +23,14 @@ const date = project.data.date.toISOString().slice(0, 7).replace('-', '.');
 		<h2>
 			<a href={withBase(`/projects/${project.id}/`)} style="text-decoration: none;">{project.data.title}</a>
 		</h2>
-		{project.data.githubUrl && (
-			<GitHubLink href={project.data.githubUrl} label={project.data.title} />
-		)}
+		<div class="project-links">
+			{project.data.githubUrl && (
+				<GitHubLink href={project.data.githubUrl} label={project.data.title} />
+			)}
+			{project.data.externalUrl && (
+				<ExternalLink href={project.data.externalUrl} label={project.data.title} />
+			)}
+		</div>
 	</div>
 	<p class="project-desc">{project.data.description}</p>
 	<ul class="tags">

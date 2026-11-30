@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
+import ExternalLink from '../../components/ExternalLink.astro';
 import GitHubLink from '../../components/GitHubLink.astro';
 import Layout from '../../layouts/Layout.astro';
 import { resolveMediaSrc, withBase } from '../../lib/paths';
@@ -45,9 +46,14 @@ const youtubeId = media?.type === 'video' ? getYouTubeId(media.src) : null;
 					</div>
 					<div class="title-row">
 						<h1>{project.data.title}</h1>
-						{project.data.githubUrl && (
-							<GitHubLink href={project.data.githubUrl} label={project.data.title} />
-						)}
+						<div class="project-links">
+							{project.data.githubUrl && (
+								<GitHubLink href={project.data.githubUrl} label={project.data.title} />
+							)}
+							{project.data.externalUrl && (
+								<ExternalLink href={project.data.externalUrl} label={project.data.title} />
+							)}
+						</div>
 					</div>
 					<p class="detail-desc">{project.data.description}</p>
 					<ul class="tags">

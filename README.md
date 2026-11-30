@@ -28,6 +28,7 @@ description: "Short project summary."
 tags: ["TypeScript", "Astro"]
 category: personal # or "professional"
 githubUrl: "https://github.com/username/project"
+externalUrl: "https://example.com/blog-post" # optional article, media, or news link
 featured: true
 date: 2026-01-15
 ---

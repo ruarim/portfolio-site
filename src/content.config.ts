@@ -18,6 +18,7 @@ const projects = defineCollection({
     category: z.enum(['professional', 'personal']).default('personal'),
     media: media.optional(),
     githubUrl: z.url().optional(),
+    externalUrl: z.url().optional(),
     featured: z.boolean().default(false),
     date: z.coerce.date(),
   }),

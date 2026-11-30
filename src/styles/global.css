@@ -300,6 +300,12 @@ hr {
 	gap: 1rem;
 }
 
+.project-links {
+	display: flex;
+	flex: 0 0 auto;
+	gap: 0.5rem;
+}
+
 .title-row h1,
 .title-row h2 {
 	margin: 0;
