@@ -19,7 +19,7 @@ media:
 
 The RNID Accessibility Assistant is an app for Zoom that helps deaf and hard-of-hearing users communicate their access needs and advocates for them during meetings. It was built collaboratively by the Royal National Institute for Deaf People (RNID) and Sonic Baume, funded by Google.org.
 
-Users anonymously declare their needs, and the agent detects barriers in real time and prompts participants or hosts to unmute, fix their camera, take turns, slow down, or spotlight the signer.
+Users anonymously declare their needs, and the app detects barriers in real time and prompts participants or hosts to unmute, fix their camera, take turns, slow down, or spotlight the signer.
 
 ## Key Features
 
