@@ -31,3 +31,8 @@ This project is a stereo algorithmic reverb plugin built in C++ with JUCE and ex
 - **Language:** C++
 - **Framework:** JUCE
 - **DSP:** Custom delay lines, Schroeder allpass filters, Hadamard feedback matrix, one-pole damping, TPT state-variable filters
+
+## Real-time Design
+
+- **UI/audio thread split:** Parameter controls and graphics run on the UI thread; the audio callback only reads published parameter state and processes samples.
+- **Deterministic audio path:** The process callback does a fixed amount of work per block with pre-allocated buffers — no file I/O, memory allocation, locks or logging — so it always finishes within the host's deadline.
